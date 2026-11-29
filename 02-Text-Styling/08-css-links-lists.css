@@ -1,0 +1,94 @@
+
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f3ff;
+    padding: 30px;
+}
+
+h1 {
+    color: purple;
+    text-align: center;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+/* Link Pseudo Classes */
+.normal-link:link {
+    color: blue;
+}
+
+.normal-link:visited {
+    color: purple;
+}
+
+.normal-link:hover {
+    color: red;
+}
+
+.normal-link:active {
+    color: green;
+}
+
+/* Button Link */
+.button-link {
+    display: inline-block;
+    background-color: purple;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.button-link:visited {
+    color: white;
+}
+
+.button-link:hover {
+    background-color: darkblue;
+}
+
+.button-link:active {
+    background-color: green;
+}
+
+/* Unordered List */
+.my-list {
+    list-style-type: square;
+    list-style-position: inside;
+}
+
+.my-list li {
+    padding: 5px;
+}
+
+/* Ordered List */
+.number-list {
+    list-style-type: upper-roman;
+}
+
+/* Navigation List */
+.navigation {
+    list-style-type: none;
+    padding: 0;
+}
+
+.navigation li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: purple;
+    font-weight: bold;
+}
+
+.navigation a:hover {
+    color: red;
+}

@@ -1,0 +1,80 @@
+
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f3ff;
+    padding: 30px;
+}
+
+/* Main Heading */
+.main-title {
+    text-align: center;
+    color: #6d28d9;
+    font-size: 36px;
+}
+
+/* Font Properties */
+.font-family {
+    font-family: Georgia, serif;
+}
+
+.font-size {
+    font-size: 24px;
+}
+
+.font-weight {
+    font-weight: bold;
+}
+
+.font-style {
+    font-style: italic;
+}
+
+.small-caps {
+    font-variant: small-caps;
+}
+
+/* Text Properties */
+.center {
+    text-align: center;
+}
+
+.underline {
+    text-decoration: underline;
+}
+
+.uppercase {
+    text-transform: uppercase;
+}
+
+.capitalize {
+    text-transform: capitalize;
+}
+
+.indent {
+    text-indent: 40px;
+}
+
+.line-height {
+    line-height: 2;
+}
+
+.letter-spacing {
+    letter-spacing: 4px;
+}
+
+.word-spacing {
+    word-spacing: 10px;
+}
+
+.shadow {
+    color: #7c3aed;
+    text-shadow: 2px 2px 4px gray;
+}
+
+/* Link Styling */
+.link {
+    text-decoration: none;
+    color: blue;
+    font-weight: bold;
+}
