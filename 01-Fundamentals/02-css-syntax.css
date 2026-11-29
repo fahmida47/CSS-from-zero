@@ -1,0 +1,22 @@
+
+/* Heading Styling */
+
+h1 {
+    color: purple;
+    font-size: 36px;
+    text-align: center;
+}
+
+/* Paragraph Styling */
+
+p {
+    color: darkblue;
+    font-size: 20px;
+}
+
+/* Subheading Styling */
+
+h2 {
+    color: green;
+    background-color: lightyellow;
+}

@@ -1,0 +1,59 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f4f6;
+    text-align: center;
+}
+
+h1 {
+    color: #6d28d9;
+}
+
+/* Color Name */
+.color-name {
+    background-color: tomato;
+}
+
+/* HEX Color */
+.hex-color {
+    background-color: #3498db;
+}
+
+/* RGB Color */
+.rgb-color {
+    background-color: rgb(46, 204, 113);
+}
+
+/* RGBA Color */
+.rgba-color {
+    background-color: rgba(255, 99, 71, 0.5);
+}
+
+/* HSL Color */
+.hsl-color {
+    background-color: hsl(270, 60%, 60%);
+}
+
+/* Common Box Styling */
+.color-box {
+    padding: 25px;
+    margin: 15px;
+    color: white;
+    font-size: 20px;
+    border-radius: 10px;
+}
+
+/* Background Properties */
+.background-box {
+    background-color: lightyellow;
+    background-image: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+    height: 250px;
+    margin: 15px;
+    padding: 20px;
+    color: white;
+    font-size: 25px;
+}

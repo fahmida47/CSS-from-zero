@@ -1,0 +1,35 @@
+/* External CSS */
+
+/* Body Styling */
+body {
+    background-color: #f5f0ff;
+    font-family: Arial, sans-serif;
+}
+
+/* Main Heading */
+h1 {
+    color: purple;
+    text-align: center;
+}
+
+/* External Heading */
+.external-heading {
+    color: darkorange;
+    font-size: 28px;
+}
+
+/* External Paragraph */
+.external-text {
+    color: darkblue;
+    font-size: 20px;
+}
+
+/* Button Styling */
+.my-button {
+    background-color: #6d28d9;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
